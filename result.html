@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StepSnap · 图文分步教程预览与导出</title>
+  <link rel="stylesheet" href="result.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">StepSnap</span>
+        <span class="step-meta" id="stepSummary">共 0 步</span>
+      </div>
+      <div class="toolbar-actions">
+        <button id="btnCopyMd" class="btn btn-secondary" type="button">一键复制 Markdown 步骤</button>
+        <button id="btnCopyAi" class="btn btn-secondary" type="button">复制 AI 润色提示词</button>
+        <button id="btnExportHtml" class="btn btn-primary" type="button">一键导出单文件 HTML</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="doc-header">
+      <label class="title-label" for="guideTitle">教程标题（点击可直接修改）</label>
+      <input id="guideTitle" class="guide-title-input" type="text" value="网页操作分步指南" placeholder="输入教程标题…">
+      <p class="doc-tip">提示：点击任意步骤文案可直接行内修改；修改和删除会同步更新导出内容。</p>
+    </section>
+
+    <div id="emptyState" class="empty-state" hidden>
+      <h2>暂无已录制的步骤</h2>
+      <p>请点击浏览器右上角 StepSnap 图标 → 点击「开始录制」→ 在任意网页点击操作后再生成教程。</p>
+    </div>
+
+    <ol id="stepsList" class="steps-list"></ol>
+  </main>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="result.js"></script>
+</body>
+</html>

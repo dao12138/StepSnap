@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StepSnap</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <header class="popup-header">
+      <div class="brand">
+        <span class="brand-dot" id="statusDot"></span>
+        <h1>StepSnap</h1>
+      </div>
+      <span class="status-pill" id="statusText">待机中</span>
+    </header>
+
+    <section class="counter-card">
+      <span class="counter-label">已捕获步骤</span>
+      <span class="counter-value" id="stepCount">0</span>
+    </section>
+
+    <div class="error-box" id="errorBox" hidden></div>
+
+    <div class="actions">
+      <button id="btnStart" class="btn btn-primary" type="button">开始录制</button>
+      <button id="btnStop" class="btn btn-dark" type="button">停止并生成教程</button>
+      <button id="btnClear" class="btn btn-ghost" type="button">清空记录</button>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
